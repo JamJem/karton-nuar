@@ -1,0 +1,222 @@
+{
+ "rain": {
+  "sek": 10,
+  "text": "Heavy night rain falling on city rooftops and stone window ledges, steady, no thunder, no music",
+  "petlya": true
+ },
+ "thunder": {
+  "sek": 5,
+  "text": "Single powerful thunder crack followed by a long deep rolling rumble, night storm",
+  "petlya": false
+ },
+ "blow": {
+  "sek": 2,
+  "text": "Dull heavy blow, then a body collapses on a wooden floor, muffled through a window",
+  "petlya": false
+ },
+ "bulb": {
+  "sek": 1.5,
+  "text": "Light bulb bursts with a pop, tiny glass pieces fall",
+  "petlya": false
+ },
+ "lamp": {
+  "sek": 1.5,
+  "text": "Old lamp pull chain switch clicks, bulb flickers with short electric buzz",
+  "petlya": false
+ },
+ "card": {
+  "sek": 0.8,
+  "text": "Single paper card swishes fast through the air",
+  "petlya": false
+ },
+ "pin": {
+  "sek": 0.6,
+  "text": "Single short dry knock of a knuckle on a thick wooden board, loud, close",
+  "petlya": false
+ },
+ "yarn": {
+  "sek": 0.9,
+  "text": "Yarn string pulled tight quickly, soft zip and light pluck",
+  "petlya": false
+ },
+ "lantern": {
+  "sek": 2,
+  "text": "Small magical lantern lights up, soft warm chime and gentle flame ignition",
+  "petlya": false
+ },
+ "steps": {
+  "sek": 3,
+  "text": "Footsteps of small leather shoes walking on a wooden floor, steady pace, indoors, close",
+  "petlya": false
+ },
+ "snore": {
+  "sek": 3.5,
+  "text": "Old man snoring softly and peacefully, one long breath in and out",
+  "petlya": false
+ },
+ "bubble": {
+  "sek": 3,
+  "text": "Magical dream bubble swells and opens, airy shimmering swirl",
+  "petlya": false
+ },
+ "tunnel": {
+  "sek": 3.5,
+  "text": "Falling through a dreamy wind tunnel, swirling airy whoosh rising in pitch to the end",
+  "petlya": false
+ },
+ "clocks": {
+  "sek": 8,
+  "text": "Many antique clocks ticking together in a large wooden room",
+  "petlya": true
+ },
+ "pick": {
+  "sek": 1,
+  "text": "Brass gear picked up from the floor, small bright metallic ring",
+  "petlya": false
+ },
+ "clunk": {
+  "sek": 1.2,
+  "text": "Heavy brass gear locks into a clock mechanism, solid metal clunk and click",
+  "petlya": false
+ },
+ "works": {
+  "sek": 5,
+  "text": "Large antique clockwork mechanism starts running, gears whirring and ratcheting",
+  "petlya": false
+ },
+ "cuckoo": {
+  "sek": 3,
+  "text": "Cuckoo clock little door pops open and the cuckoo calls twice",
+  "petlya": false
+ },
+ "spring": {
+  "sek": 1,
+  "text": "Cartoon metal spring boing, single",
+  "petlya": false
+ },
+ "curtain": {
+  "sek": 2,
+  "text": "Heavy velvet theater curtain slides quickly along the rail",
+  "petlya": false
+ },
+ "sea": {
+  "sek": 10,
+  "text": "Gentle sea waves lapping against a small wooden boat, slight creaking, calm",
+  "petlya": true
+ },
+ "flip": {
+  "sek": 0.8,
+  "text": "Large cardboard sheet flips over quickly, single flap",
+  "petlya": false
+ },
+ "splash": {
+  "sek": 1.6,
+  "text": "Heavy stone dropped into a lake, one big loud water splash",
+  "petlya": false
+ },
+ "fish": {
+  "sek": 1.2,
+  "text": "Small fish jumps out of the water and back, little splash",
+  "petlya": false
+ },
+ "eye": {
+  "sek": 2.5,
+  "text": "Giant stone eyelid slowly opens, eerie deep creaking",
+  "petlya": false
+ },
+ "whisper": {
+  "sek": 10,
+  "text": "Dark nightmare corridor, many unintelligible ghostly whispers and a deep rumbling drone",
+  "petlya": true
+ },
+ "heart": {
+  "sek": 4,
+  "text": "Deep tense human heartbeat, slow, isolated",
+  "petlya": false
+ },
+ "blink": {
+  "sek": 2,
+  "text": "Wet squishy eyes opening one after another, horror cartoon",
+  "petlya": false
+ },
+ "run": {
+  "sek": 5,
+  "text": "Fast panicked running footsteps of small shoes on hollow wooden planks, close",
+  "petlya": false
+ },
+ "grab": {
+  "sek": 0.7,
+  "text": "Sheet of paper snatched quickly by a hand",
+  "petlya": false
+ },
+ "hands": {
+  "sek": 1.8,
+  "text": "Many hands lunge and grab, big cloth whoosh ending in a heavy impact",
+  "petlya": false
+ },
+ "tear": {
+  "sek": 2,
+  "text": "Large sheet of thick cardboard paper torn in half, close, crisp",
+  "petlya": false
+ },
+ "night": {
+  "sek": 8,
+  "text": "Quiet night on city rooftops, soft distant wind, faint crickets",
+  "petlya": true
+ },
+ "meow": {
+  "sek": 1.2,
+  "text": "Cat meows once, short, curious",
+  "petlya": false
+ },
+ "knock": {
+  "sek": 0.7,
+  "text": "Hanging wooden sign swings on a rope and knocks once, soft",
+  "petlya": false
+ },
+ "drone": {
+  "sek": 10,
+  "text": "Very low dark horror drone, slow evolving sub bass rumble with distant metallic resonance, oppressive",
+  "petlya": true
+ },
+ "breath": {
+  "sek": 2.5,
+  "text": "Slow raspy breath right behind your ear, one inhale and exhale, horror, very close",
+  "petlya": false
+ },
+ "riser": {
+  "sek": 4,
+  "text": "Tense horror riser building from silence to a sudden stop, bowed metal and strings",
+  "petlya": false
+ },
+ "sting": {
+  "sek": 2,
+  "text": "Sudden deep horror impact hit with dissonant low strings tail",
+  "petlya": false
+ },
+ "flick": {
+  "sek": 1,
+  "text": "Old electric light flickers and dies, buzzing crackle",
+  "petlya": false
+ },
+ "creak": {
+  "sek": 2,
+  "text": "Old wooden floorboard creaks slowly under a heavy step, quiet house at night",
+  "petlya": false
+ },
+ "cloth": {
+  "sek": 1,
+  "text": "Hand slides into a coat pocket, soft fabric rustle, very close",
+  "petlya": false
+ },
+ "stop": {
+  "sek": 1.2,
+  "text": "Big clock mechanism suddenly jams and stops, one heavy metallic tick and silence",
+  "petlya": false
+ },
+ "ring": {
+  "sek": 4,
+  "text": "High pitched tinnitus ringing in the ears, slowly fading, quiet",
+  "petlya": false
+ }
+}

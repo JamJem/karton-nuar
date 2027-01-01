@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.pyc
+# живые записи — только для своих роликов
+zvuki/zhivye/
+noty/svoi/

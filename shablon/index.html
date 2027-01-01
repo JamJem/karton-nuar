@@ -1,0 +1,9 @@
+<!doctype html><meta charset="utf-8"><style>body{margin:0;background:#000}</style><canvas id="c"></canvas>
+<script>
+// первая ошибка любого файла уходит в терминал
+const log = s => fetch('/log', { method: 'POST', body: s }); let failed = false;
+const fail = m => { if (!failed) { failed = true; log('ОШИБКА ' + m); } };
+window.onerror = (m, f, l, c, e) => fail(m + ' ' + String(f).split('/').pop() + ':' + l + '\n' + (e && e.stack || ''));
+window.onunhandledrejection = e => fail(e.reason && e.reason.stack || e.reason);
+</script>
+<script src="film.js"></script><script src="art.js"></script><script src="engine.js"></script><script src="puppets.js"></script><script src="rekvizit.js"></script><script src="scenes.js"></script><script src="main.js"></script>
